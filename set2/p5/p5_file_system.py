@@ -1,8 +1,8 @@
 
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P5 - Student File Management System
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P5 - Student File Management System
+Date: November 17, 2026
 
 import csv
 from pathlib import Path
@@ -11,7 +11,6 @@ from pathlib import Path
 FILE_NAME = Path(__file__).resolve().parent / "students.txt"
 
 
-# Function 1: Load student records
 def load_records():
     students = []
 
@@ -44,7 +43,6 @@ def load_records():
     return students
 
 
-# Function 2: Save student records
 def save_records(students):
     try:
         with open(FILE_NAME, "w", newline="") as file:
@@ -69,7 +67,6 @@ def save_records(students):
     return False
 
 
-# Function 3: Add a student
 def add_student(students):
     print("\n===== ADD STUDENT =====")
 
@@ -115,7 +112,7 @@ def add_student(students):
         print("Student record added successfully!")
 
 
-# Function 4: Display all students
+
 def display_students(students):
     print("\n===== ALL STUDENT RECORDS =====")
 
@@ -123,7 +120,6 @@ def display_students(students):
         print("No student records available.")
         return
 
-    # Sort student records by Student ID
     sorted_students = sorted(students, key=lambda student: student["id"])
 
     for student in sorted_students:
@@ -134,7 +130,6 @@ def display_students(students):
         print("Grade:", student["grade"])
 
 
-# Function 5: Search student by ID
 def search_student(students):
     print("\n===== SEARCH STUDENT =====")
 
@@ -156,8 +151,6 @@ def search_student(students):
 
     print("Student record not found.")
 
-
-# Function 6: Update student information
 def update_student(students):
     print("\n===== UPDATE STUDENT =====")
 
@@ -212,7 +205,6 @@ def update_student(students):
     print("Student record not found.")
 
 
-# Main program
 def main():
     students = load_records()
 
@@ -254,6 +246,5 @@ def main():
             print("Menu operation finished.")
 
 
-# Run the program
 if __name__ == "__main__":
     main()
