@@ -1,10 +1,9 @@
 
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P4 - Exception Handling
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P4 - Exception Handling
+Date: November 17, 2026
 
-# Function 1: Divide two numbers safely
 def divide_numbers():
     print("\n===== DIVISION =====")
 
@@ -26,8 +25,6 @@ def divide_numbers():
     finally:
         print("Division operation finished.")
 
-
-# Function 2: Read a text file
 def read_file():
     print("\n===== FILE READER =====")
 
@@ -59,7 +56,6 @@ def read_file():
         print("File reading operation finished.")
 
 
-# Main menu
 while True:
     print("\n===== EXCEPTION HANDLING PROGRAM =====")
     print("1. Divide Two Numbers")
