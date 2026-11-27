@@ -1,8 +1,8 @@
 
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P7 - Classes and Objects
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P7 - Classes and Objects
+Date: November 17, 2026
 
 
 class Subject:
@@ -22,11 +22,9 @@ class Student:
         self.__grade = 0
         self.set_grade(grade)
 
-    # Getter: returns the student's private grade.
     def get_grade(self):
         return self.__grade
 
-    # Setter: accepts only grades from 0 to 100.
     def set_grade(self, new_grade):
         if 0 <= new_grade <= 100:
             self.__grade = new_grade
@@ -55,7 +53,7 @@ class Section:
         self.students = []
 
     def add_student(self, student):
-        # Check if the student ID already exists.
+    
         for existing_student in self.students:
             if existing_student.student_id == student.student_id:
                 print("Student ID already exists!")
@@ -64,7 +62,6 @@ class Section:
         self.students.append(student)
         return True
 
-    # Search for a student using their ID.
     def find_student(self, student_id):
         for student in self.students:
             if student.student_id == student_id:
@@ -84,31 +81,25 @@ class Section:
         print("Total Students:", len(self.students))
 
 
-# Create a subject object.
 subject_info = Subject("Information Management", "Ma'am Harlyn")
 
-# Create three student objects.
 student1 = Student("2026-001", "Rizalyn Cantong", 95)
 student2 = Student("2026-002", "Kingsley Hilario", 90)
 student3 = Student("2026-003", "Jai Santos", 88)
 
-# Create a section and add the students.
 bsit_section = Section("BSIT 4A", subject_info)
 
 bsit_section.add_student(student1)
 bsit_section.add_student(student2)
 bsit_section.add_student(student3)
 
-# Display the original student information.
 print("===== ORIGINAL STUDENT RECORDS =====")
 bsit_section.display_section()
 
-# Test duplicate student ID validation.
 print("\n===== TEST DUPLICATE STUDENT ID =====")
 duplicate_student = Student("2026-001", "Test Student", 85)
 bsit_section.add_student(duplicate_student)
 
-# Search for a student using their ID.
 print("\n===== SEARCH STUDENT BY ID =====")
 search_id = input("Enter Student ID to search: ")
 
@@ -120,11 +111,9 @@ if found_student:
 else:
     print("Student ID not found!")
 
-# Update the grade of one student.
 print("\n===== UPDATE STUDENT GRADE =====")
 print("Student:", student2.name)
 student2.update_grade(98)
 
-# Display the updated student information.
 print("\n===== UPDATED STUDENT RECORDS =====")
 bsit_section.display_section()
