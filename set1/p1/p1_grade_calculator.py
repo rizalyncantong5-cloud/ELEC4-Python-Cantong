@@ -1,14 +1,11 @@
 
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P1 - Student Grade Calculator
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P1 - Student Grade Calculator
+Date: November 17, 2026
 
-# Global variable for storing the grades
 grade_list = []
 
-
-# Function 1: Get grades from the user
 def input_grades():
     entered_grades = []
 
@@ -41,24 +38,18 @@ def input_grades():
     return entered_grades
 
 
-# Function 2: Calculate the average
 def find_average(scores):
     return sum(scores) / len(scores)
 
 
-# Function 3: Find the highest grade
 def find_highest(scores):
     highest = max(scores)
     return highest
 
-
-# Function 4: Find the lowest grade
 def find_lowest(scores):
     lowest = min(scores)
     return lowest
 
-
-# Function 5: Check the student's result
 def check_result(scores):
     average = find_average(scores)
 
@@ -68,7 +59,6 @@ def check_result(scores):
     return "FAILED"
 
 
-# Function 6: Show the complete results
 def show_results(scores):
     average = round(find_average(scores), 2)
     highest = find_highest(scores)
@@ -83,7 +73,6 @@ def show_results(scores):
     print(f"Final Result   : {result}")
     print("===================================")
 
-# Main program
 while True:
     print("\n===== STUDENT GRADE CALCULATOR =====")
     print("1. Enter Grades")
@@ -111,9 +100,3 @@ while True:
     else:
         print("Invalid option. Please choose 1, 2, or 3.")
 
-
-# LOCAL AND GLOBAL VARIABLES:
-# A global variable is declared outside a function and can be accessed in different parts of the program.
-# In this program, grade_list is the global variable used to store the student's grades.
-# A local variable is declared inside a function and is only available within that function.
-# For example, entered_grades is local to input_grades() and stores the grades before returning them.
