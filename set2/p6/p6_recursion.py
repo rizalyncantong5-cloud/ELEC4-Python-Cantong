@@ -1,48 +1,40 @@
 
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P6 - Recursive Functions
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P6 - Recursive Functions
+Date: November 17, 2026
 
 def factorial(n):
-    # Base case: factorial of 0 or 1 is 1.
+   
     if n <= 1:
         return 1
 
-    # Recursive call: multiply n by the factorial of n - 1.
     return n * factorial(n - 1)
 
-
 def fibonacci(n):
-    # Base case: the first two Fibonacci values are 0 and 1.
+   
     if n == 0:
         return 0
     if n == 1:
         return 1
 
-    # Recursive call: add the two previous Fibonacci values.
     return fibonacci(n - 1) + fibonacci(n - 2)
 
-
 def sum_numbers(n):
-    # Base case: the sum from 1 to 0 is 0.
+   
     if n == 0:
         return 0
-
-    # Recursive call: add n to the sum of the previous numbers.
+  
     return n + sum_numbers(n - 1)
 
-
 def search(items, target):
-    # Base case: an empty list means the target was not found.
+
     if len(items) == 0:
         return False
-
-    # Base case: the first item matches the target.
+   
     if items[0] == target:
         return True
 
-    # Recursive call: search the remaining items.
     return search(items[1:], target)
 
 
