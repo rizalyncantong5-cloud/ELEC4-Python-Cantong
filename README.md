@@ -1,19 +1,11 @@
-# ELEC4 - Python Activities
-
-## Student Information
+ELEC4 - Python Activities
 
 - **Name:** Rizalyn A. Cantong
 - **Section:** IV-BSIT A
 - **Course:** Bachelor of Science in Information Technology
 - **Subject:** ELEC4 - Python Programming
 
-## Project Description
-
 This repository contains my Python activities for ELEC4. These activities demonstrate the use of Python basics, functions, data structures, exception handling, file handling, recursion, classes, objects, and inheritance.
-
-## Activities
-
-### Set 1 - Python Activities
 
 | Activity | Description | Folder |
 |---|---|---|
@@ -22,7 +14,6 @@ This repository contains my Python activities for ELEC4. These activities demons
 | P3 | Student Record Manager | [P3](set1/p3/) |
 | P4 | Exception Handling | [P4](set1/p4/) |
 
-### Set 2 - Python Activities
 
 | Activity | Description | Folder |
 |---|---|---|
@@ -31,7 +22,6 @@ This repository contains my Python activities for ELEC4. These activities demons
 | P7 | Classes and Objects | [P7](set2/p7/) |
 | P8 | Inheritance and Polymorphism | [P8](set2/p8/) |
 
-## How to Run the Programs
 
 1. Clone this repository:
 
@@ -53,14 +43,12 @@ This repository contains my Python activities for ELEC4. These activities demons
 
    Replace the file path with the activity you want to run.
 
-## Technologies Used
 
 - Python
 - Visual Studio Code
 - Git
 - GitHub
 
-## Repository Structure
 
 ```text
 ELEC4-Python-Cantong/
@@ -80,16 +68,13 @@ ELEC4-Python-Cantong/
 └── README.md
 ```
 
-## Screenshots
 
-### Set 1
 
 - P1 - [View Screenshot](screenshots/set1/P1.png)
 - P2 - [View Screenshot](screenshots/set1/P2.png)
 - P3 - [View Screenshot](screenshots/set1/P3.png)
 - P4 - [View Screenshot](screenshots/set1/P4.png)
 
-### Set 2
 
 - P5 Add and Display - [View Screenshot](screenshots/set2/P5-Add-Display.png)
 - P5 Search and Update - [View Screenshot](screenshots/set2/P5-Search-Update.png)
@@ -97,8 +82,6 @@ ELEC4-Python-Cantong/
 - P6 Search - [View Screenshot](screenshots/set2/P6-Search.png)
 - P7 Classes and Objects - [View Screenshot](screenshots/set2/P7-Classes-and-Objects.png)
 - P8 Inheritance and Polymorphism - [View Screenshot](screenshots/set2/P8-Inheritance-and-Polymorphism.png)
-
-## Author
 
 Rizalyn A. Cantong
 
