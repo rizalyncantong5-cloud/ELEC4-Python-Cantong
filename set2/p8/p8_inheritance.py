@@ -1,11 +1,9 @@
 
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P8 - Inheritance and Polymorphism
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P8 - Inheritance and Polymorphism
+Date: November 17, 2026
 
-
-# Parent class
 class Person:
     def __init__(self, name, age):
         if age <= 0:
@@ -22,7 +20,6 @@ class Person:
         print("I am", self.age, "years old.")
 
 
-# Student inherits from Person
 class Student(Person):
     def __init__(self, name, age, student_id, course):
         super().__init__(name, age)
@@ -36,7 +33,6 @@ class Student(Person):
         self.student_id = student_id
         self.course = course
 
-    # Override the introduce method
     def introduce(self):
         print("\n===== STUDENT INFORMATION =====")
         print("Name:", self.name)
@@ -45,8 +41,6 @@ class Student(Person):
         print("Course:", self.course)
         print("I am currently studying at the university.")
 
-
-# Teacher inherits from Person
 class Teacher(Person):
     def __init__(self, name, age, subject, department):
         super().__init__(name, age)
@@ -60,7 +54,6 @@ class Teacher(Person):
         self.subject = subject
         self.department = department
 
-    # Override the introduce method
     def introduce(self):
         print("\n===== TEACHER INFORMATION =====")
         print("Name:", self.name)
@@ -69,8 +62,6 @@ class Teacher(Person):
         print("Department:", self.department)
         print("I am a teacher who guides students in learning.")
 
-
-# Create different objects
 person1 = Person("Alex Cruz", 30)
 
 student1 = Student(
@@ -87,19 +78,13 @@ teacher1 = Teacher(
     "Information Technology"
 )
 
-
-# Store different objects in one list.
 people = [person1, student1, teacher1]
 
-
-# Polymorphism: each object uses its own introduce() method.
 print("===== PEOPLE INTRODUCTION SYSTEM =====")
 
 for person in people:
     person.introduce()
 
-
-# Test invalid age validation.
 print("\n===== TEST INVALID AGE =====")
 
 try:
@@ -107,8 +92,6 @@ try:
 except ValueError as error:
     print("Validation Error:", error)
 
-
-# Test empty student ID validation.
 print("\n===== TEST EMPTY STUDENT ID =====")
 
 try:
@@ -121,8 +104,6 @@ try:
 except ValueError as error:
     print("Validation Error:", error)
 
-
-# Test empty course validation.
 print("\n===== TEST EMPTY COURSE =====")
 
 try:
@@ -136,7 +117,6 @@ except ValueError as error:
     print("Validation Error:", error)
 
 
-# Test empty teacher subject validation.
 print("\n===== TEST EMPTY TEACHER SUBJECT =====")
 
 try:
@@ -149,8 +129,6 @@ try:
 except ValueError as error:
     print("Validation Error:", error)
 
-
-# Test empty teacher department validation.
 print("\n===== TEST EMPTY TEACHER DEPARTMENT =====")
 
 try:
@@ -164,9 +142,3 @@ except ValueError as error:
     print("Validation Error:", error)
 
 
-# Explanation:
-# Inheritance allows a child class to reuse the attributes and methods of a parent class.
-# The Student and Teacher classes inherit the name and age attributes from Person.
-# The super() function calls the constructor of the parent class.
-# Polymorphism allows different objects to use the same method name but perform different actions.
-# In this program, each object has its own version of the introduce() method.
