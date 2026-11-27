@@ -1,16 +1,13 @@
-# Name: Rizalyn A. Cantong
-# Section: IV-BSIT A
-# Activity: P3 - Student Record Manager
-# Date: November 17, 2026
+Name: Rizalyn A. Cantong
+Section: IV-BSIT A
+Activity: P3 - Student Record Manager
+Date: November 17, 2026
 
-# List for storing student names
 student_list = []
 
-# Set for checking duplicate names
 name_checker = set()
 
 
-# Function 1: Add a student
 def add_student():
     name = input("Enter student name: ").strip()
 
@@ -26,7 +23,6 @@ def add_student():
         print("Student added successfully!")
 
 
-# Function 2: Remove a student
 def remove_student():
     name = input("Enter the name to remove: ").strip()
 
@@ -49,8 +45,6 @@ def remove_student():
     else:
         print("Student not found.")
 
-
-# Function 3: Search for a student
 def search_student():
     keyword = input("Enter name to search: ").strip().casefold()
 
@@ -71,7 +65,6 @@ def search_student():
         print("No matching student found.")
 
 
-# Function 4: Display all students
 def display_students():
     print("\n===== STUDENT RECORDS =====")
 
@@ -87,7 +80,6 @@ def display_students():
     print("Total Students:", len(student_list))
 
 
-# Main menu
 while True:
     print("\n===== STUDENT RECORD MANAGER =====")
     print("1. Add Student")
@@ -117,9 +109,3 @@ while True:
     else:
         print("Invalid choice. Please select 1 to 5.")
 
-
-# LIST AND SET:
-# A list stores student names and allows the program to display them in order.
-# A set stores unique name keys and helps prevent duplicate student records.
-# Lists can contain duplicate values, while sets only keep unique values.
-# In this program, the list manages the records while the set checks duplicates.
